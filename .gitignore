@@ -1,0 +1,11 @@
+.DS_Store
+/node_modules
+# Ignore Next.js build output
+.next
+
+# Ignore large assets
+*.mp4
+*.psd
+*.zip
+*.webm
+*.mov
