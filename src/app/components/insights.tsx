@@ -5,12 +5,19 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowRight, ArrowLeft } from 'lucide-react'
 
 const insights = [
-   {
-        title: "Sales Forecasting Dashboard: Predict Future Trends with Confidence",
-        date: "July 2, 2025",
-        image: "/images/salesforecasting.png",
-        description: "This interactive dashboard uses CSV input to visualize past sales data and forecast future performance with smooth trend curves and growth analysis. It includes dynamic graphs, growth suggestions, and cultural insights through CHARMS analysis — all styled for an engaging experience."
-   },
+{
+  title: "Imegera: AI Image Generator with Secure Credits & Payments",
+  date: "October 15, 2025",
+  image: "/images/imegera.png",
+  description: "Imegera is a full-stack AI image generation platform that transforms text prompts into high-quality visuals using advanced AI APIs. It features JWT-based authentication, a secure credit system with Razorpay payments, and persistent image history storage. The platform includes a modern animated UI for an engaging and seamless user experience."
+}, 
+{
+  title: "Sales Forecasting Dashboard: Predict Future Trends with Confidence",
+  date: "July 2, 2025",
+  image: "/images/salesforecasting.png",
+  description: "This interactive dashboard uses CSV input to visualize past sales data and forecast future performance with smooth trend curves and growth analysis. It includes dynamic graphs, growth suggestions, and cultural insights through CHARMS analysis — all styled for an engaging experience."
+},
+ 
 
 {
   title: "Smart Grocery & Expiry Tracker: Reduce Waste, Stay Fresh",

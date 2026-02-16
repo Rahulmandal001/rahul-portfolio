@@ -56,10 +56,17 @@ export function AboutMe() {
           <motion.div className="mt-6" variants={itemVariants}>
             <h3 className="text-2xl font-semibold text-white mb-3">Key Skills</h3>
             <ul className="grid grid-cols-2 gap-2">
-              <Skill title="Web Development" />
-              <Skill title="JavaScript"/>
-              <Skill title="Python" />
-              <Skill title="Git & GitHub" />
+            <Skill title="Full-Stack Web Dev" />
+            <Skill title="React.js & Next.js" />
+            <Skill title="Node.js & Express.js" />
+            <Skill title="MongoDB & Database" />
+            <Skill title="JavaScript (ES6+)" />
+            <Skill title="Python" />
+            <Skill title="REST APIs Integration" />
+            <Skill title="Authentication (JWT)" />
+            <Skill title="AI APIs Integration" />
+            <Skill title="Git & GitHub" />
+            <Skill title="Tailwind CSS" />
             </ul>
           </motion.div>
           <motion.div className="mt-6" variants={itemVariants}>
